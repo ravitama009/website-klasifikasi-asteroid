@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klasifikasi Asteroid</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"/>
+</head>
+<body>
+    <main class="container">
+        <hgroup>
+            <h1>Demo Klasifikasi Asteroid ☄️</h1>
+            <h2>Masukkan parameter orbit untuk mendapatkan prediksi kelas.</h2>
+        </hgroup>
+        
+        <form action="/predict" method="post">
+            <label for="a">Sumbu Semi-Mayor (a)</label>
+            <input type="text" id="a" name="a" placeholder="Contoh: 2.76" required>
+            
+            <label for="e">Eksentrisitas (e)</label>
+            <input type="text" id="e" name="e" placeholder="Contoh: 0.07" required>
+            
+            <label for="i">Inklinasi (i)</label>
+            <input type="text" id="i" name="i" placeholder="Contoh: 10.59" required>
+            
+            <label for="q">Jarak Perihelion (q)</label>
+            <input type="text" id="q" name="q" placeholder="Contoh: 2.56" required>
+            
+            <label for="per">Periode Orbit (per)</label>
+            <input type="text" id="per" name="per" placeholder="Contoh: 4.59" required>
+            
+            <button type="submit">Prediksi Kelas</button>
+        </form>
+    </main>
+</body>
+</html>
